@@ -7,4 +7,5 @@ import { SITE_URL } from "./src/data/domain.js";
 export default defineConfig({
   plugins: [react(), tailwindcss(), siteUrl(SITE_URL)],
   build: { sourcemap: false }, // don't ship source maps to visitors
+  base: '/bigari-editors/',
 });
